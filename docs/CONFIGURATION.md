@@ -9,6 +9,7 @@
 - [Paths](#paths)
 - [Worker strict mode](#worker-strict-mode)
 - [Worker load readiness](#worker-load-readiness)
+  - [Symfony Beacon (`make check-fast`)](#symfony-beacon-make-check-fast)
 
 ## Phased rulesets (recommended)
 
