@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## Table of contents
 
 - [[Unreleased]](#unreleased)
+- [[1.4.1] - 2026-12-13](#141---2026-12-13)
 - [[1.4.0] - 2026-11-15](#140---2026-11-15)
 - [[1.3.2] - 2026-10-22](#132---2026-10-22)
 - [[1.3.1] - 2026-10-20](#131---2026-10-20)
@@ -26,6 +27,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - [[1.0.0] - 2026-07-22](#100---2026-07-22)
 
 ## [Unreleased]
+
+## [1.4.1] - 2026-12-13
 
 ### Changed
 
@@ -252,7 +255,8 @@ First stable release of `nowo-tech/phpstan-frankenphp`: PHPStan rules to migrate
 - `NoSuperglobalAccessRule` defaults to `$_ENV` + `$_SESSION` only (aligned with FrankenPHP worker reset behaviour); request superglobals are opt-in via worker-strict / `flagRequestSuperglobals`.
 - Mutable static guidance no longer recommends invalid `readonly static` properties.
 
-[Unreleased]: https://github.com/nowo-tech/PhpStanFrankenPhp/compare/v1.4.0...HEAD
+[Unreleased]: https://github.com/nowo-tech/PhpStanFrankenPhp/compare/v1.4.1...HEAD
+[1.4.1]: https://github.com/nowo-tech/PhpStanFrankenPhp/releases/tag/v1.4.1
 [1.4.0]: https://github.com/nowo-tech/PhpStanFrankenPhp/releases/tag/v1.4.0
 [1.3.2]: https://github.com/nowo-tech/PhpStanFrankenPhp/releases/tag/v1.3.2
 [1.3.1]: https://github.com/nowo-tech/PhpStanFrankenPhp/releases/tag/v1.3.1
