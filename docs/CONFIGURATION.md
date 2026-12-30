@@ -9,7 +9,7 @@
 - [Paths](#paths)
 - [Worker strict mode](#worker-strict-mode)
 - [Worker load readiness](#worker-load-readiness)
-  - [Symfony Beacon (`make check-fast`)](#symfony-beacon-make-check-fast)
+  - [Host application (`make check-fast`)](#host-application-make-check-fast)
 
 ## Phased rulesets (recommended)
 
@@ -120,7 +120,7 @@ parameters:
             path: src/Tree/ClosureTableWalker.php
 ```
 
-### Symfony Beacon (`make check-fast`)
+### Host application (`make check-fast`)
 
-Beacon includes `rules.neon` in `phpstan.neon.dist`, and `make check-fast` runs that PHPStan configuration (`phpstan-analyse`). To enable the rules there, after bumping `nowo-tech/phpstan-frankenphp` to the release that ships them, add the parameters above under `parameters.frankenphp` in `phpstan.neon.dist` (no new include). Existing findings go into `phpstan-baseline.neon` or are fixed first; `check-fast` then fails on any new one.
+A host application may include `rules.neon` in `phpstan.neon.dist`, where `make check-fast` runs that PHPStan configuration (`phpstan-analyse`). To enable the rules there, after bumping `nowo-tech/phpstan-frankenphp` to the release that ships them, add the parameters above under `parameters.frankenphp` in `phpstan.neon.dist` (no new include). Existing findings go into `phpstan-baseline.neon` or are fixed first; `check-fast` then fails on any new one.
 

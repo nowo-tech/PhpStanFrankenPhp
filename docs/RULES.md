@@ -358,7 +358,7 @@ includes:
 
 ### Worker load readiness (opt-in)
 
-Four heuristic rules for Doctrine apps that serve concurrent writes from long-lived workers (Beacon spec 239). Background: in DBAL 4 a nested `Connection::rollBack()` runs `ROLLBACK TO SAVEPOINT` before it lowers the nesting level. On a MySQL deadlock (1213) the server rolls back the whole transaction and drops every savepoint, so that rollback fails with 1305, the nesting level is never lowered, and the worker's connection stays nested for every later request (only `Connection::close()` resets it). The caller sees 1305 instead of the deadlock, so nothing retries.
+Four heuristic rules for Doctrine apps that serve concurrent writes from long-lived workers (host application spec 239). Background: in DBAL 4 a nested `Connection::rollBack()` runs `ROLLBACK TO SAVEPOINT` before it lowers the nesting level. On a MySQL deadlock (1213) the server rolls back the whole transaction and drops every savepoint, so that rollback fails with 1305, the nesting level is never lowered, and the worker's connection stays nested for every later request (only `Connection::close()` resets it). The caller sees 1305 instead of the deadlock, so nothing retries.
 
 All four are **off by default**, like `noMissingResetInterface`. Each has its own parameter:
 
