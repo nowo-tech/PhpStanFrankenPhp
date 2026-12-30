@@ -106,7 +106,7 @@ As a platform engineer, I optionally enable **hardening** rules to block fork, u
 
 ## Success Criteria
 
-- **SC-001**: **30/30** production PHP files under `src/` mapped in [`code-inventory.md`](code-inventory.md).
+- **SC-001**: **36/36** production PHP files under `src/` mapped in [`code-inventory.md`](code-inventory.md).
 - **SC-002**: `composer test` passes; `composer demo-*-good` reports zero errors; bad demos fail as expected.
 - **SC-003**: `docs/RULES.md` lists every shipped rule with identifier and justification.
 
